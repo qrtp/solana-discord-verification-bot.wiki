@@ -1,4 +1,4 @@
-Let's get started, the whole process should take less than 10 minutes if you go quick! If you don't want to read, we have a [video walkthrough](https://www.youtube.com/watch?v=QFRDIN4athM) showing how to set everything up from start to finish.
+Let's get started! This guide walks you through the simple process of registering your project with our hosted Discord verification service. The whole process should take less than 10 minutes if you go quick! If you don't want to read, we have a [video walkthrough](https://www.youtube.com/watch?v=QFRDIN4athM) showing how to set everything up from start to finish.
 
 ### Step 1 - Create a Discord bot
 A Discord bot must be created and invited to your server. Our verification service will interact with this bot to assign roles to your Discord users. 
