@@ -3,7 +3,7 @@ This guide walks you through the simple process of registering your project with
 * Free tier - basic verification services for all projects
 * Premium tier - advanced verification services for our [NFT holders](http://mint.nft4cause.app)
 
-## Service tiers
+## Service tier features
 The following table shows a comparison of free and premium features. Most importantly, **the count / trait based NFT verification falls under premium tier**. 
 
 <img width="1073" alt="image" src="https://user-images.githubusercontent.com/21039114/158031037-02ef0065-7455-4346-997f-4ebb3ec736f7.png">
@@ -16,7 +16,8 @@ Advanced verification is reserved for our [NFT holders](https://mint.nft4cause.a
 
 * Role 1 - User holds at least 1 NFT
 * Role 2 - User holds at least 5 NFTs
-* Role 3 - User holds at least 10 NFTs
+* Role 3 - User holds at least 5 NFTs with metadata shirt=legendary
+* Role 4 - User holds at least 10 NFTs
 
 ## How to upgrade to premium service
 Simply make a donation by minting one of our [Pandemic Heroes NFT's](https://mint.nft4cause.app) for 1 SOL. Keep this NFT in the wallet used to manage your project, and it will unlock all the premium features of our service. Every time you save your project from the management console, we analyze your wallet to determine if premium services are available.
@@ -29,3 +30,42 @@ Our mission is giving back to communities at every level. We won't take up a lot
 
 ## Setup your Solana NFT project for verification
 Let's get started, the whole process should take less than 10 minutes if you go quick! If you don't want to read, we have a [video walkthrough](https://www.youtube.com/watch?v=QFRDIN4athM) showing how to set everything up from start to finish.
+
+### Step 1 - Setup your Discord bot
+A Discord bot must be created and invited to your server. Our verification service will interact with this bot to assign roles to your Discord users. 
+
+* Navigate to [https://discord.com/developers/applications](https://discord.com/developers/applications) to get started
+* Click "New Application" at the top right of the screen and choose a name for your bot
+* Click "Bot" button on the left navigation of your new application
+* * Click "Add Bot" button
+* * Click "Reset Token" button on your new bot
+* * **Write down the bot token, you'll need this alter**
+* * Scroll down on the bot page and enable "Presence intent" and "Server members intent"
+* Click "OAuth2" button on the left navigation of your new application
+* * Click "Reset Secret" button
+* * **Write down the client secret, you'll need this later**
+* * **Write down the client ID, you'll need this later**
+* Click the "URL Generator" under "OAuth2" on the left navigation of your new application
+* * Click "bot" in the middle column
+* * Click "Administrator" on the bottom left column
+* * Scroll down and copy the URL that has been created
+
+### Step 2 - Invite the new Discord bot to your server
+Use the URL from the step above and paste it into a new browser window. This will initiate the process to invite your new bot to your Discord server. Select the desired Discord server and approve all the authorizations.
+
+### Step 3 - Turn on developer mode in Discord preferences
+
+### Step 4 - Create Discord roles in your server
+You need to create at lease one Discord role on your server that you want to assign to your NFT holders. 
+
+* Right click your server
+* Select "settings"
+* Select "roles"
+* Add a new role and choose a name
+* **Right click the new role and copy the ID, you'll need this later**
+* IMPORTANT - in the server role list, slide your new bot _higher_ than the role you want to assign. Since discord roles are hierarchical, the bot must have more permission than the role it is trying to assign.
+
+### Step 5 - Register your project at NFT 4 Cause
+It's time to setup your project with the verification service.
+
+* In a new browser window navigate to [https://verify.4cause.app/manage](https://verify.4cause.app/manage)
