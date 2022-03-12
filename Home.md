@@ -17,5 +17,6 @@ Want to see it in action? There's a [live demo on YouTube](https://www.youtube.c
 
 ## Verified experience
 This is the page your users will see after they've been verified.
+
 <img width="865" alt="image" src="https://user-images.githubusercontent.com/21039114/158035124-9540ca44-e2bc-429f-9c14-efd0c26e0a53.png">
 
