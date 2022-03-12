@@ -84,24 +84,24 @@ It's time to setup your project with the verification service.
 * Fill out the project registration form
   * Project info field (self explanatory)
   * Mint info
-    * Update authority ID - **(required)** Find one of your NFTs and look it up on solscan, like [this one](https://solscan.io/token/4hC6miMZr3f7SCPC9Eq4K8krMYDHcxF3WFbEdT73QkfY) in our Pandemic Heroes collection. Copy the update authority ID and paste into this field, which in our example NFT is `
+    * `Update authority ID` - **(required)** Find one of your NFTs and look it up on solscan, like [this one](https://solscan.io/token/4hC6miMZr3f7SCPC9Eq4K8krMYDHcxF3WFbEdT73QkfY) in our Pandemic Heroes collection. Copy the update authority ID and paste into this field, which in our example NFT is `
 8DyNeQYMWY6NLpPN7S1nTcDy2WXLnm5rzrtdWA2H2t6Y`
-    * Treasury / royalty wallet ID - **(required)** This is the Solana wallet that we will monitor for sales activity. It can be your treasury wallet (during a mint) or royalty wallet (for secondary sales). Copy the desired wallet ID and paste into this field.
-    * White list token ID - (optional) This can be a _comma separated list_ of white list token IDs or additionally NFT update authority IDs we will consider when determining user holding status.
+    * `Treasury / royalty wallet ID` - **(required)** This is the Solana wallet that we will monitor for sales activity. It can be your treasury wallet (during a mint) or royalty wallet (for secondary sales). Copy the desired wallet ID and paste into this field.
+    * `White list token ID` - (optional) This can be a _comma separated list_ of white list token IDs or additionally NFT update authority IDs we will consider when determining user holding status.
   * Discord server info
-    * Discord URL - An invite link URL to your server
-    * Discord server ID - The server ID you copied down earlier
-    * Discord default role ID - The role ID you copied down earlier. For basic verification, this is the role all users will receive if they hold at least one of your project's NFTs.
+    * `Discord URL` - An invite link URL to your server
+    * `Discord server ID` - The server ID you copied down earlier
+    * `Discord default role ID` - The role ID you copied down earlier. For basic verification, this is the role all users will receive if they hold at least one of your project's NFTs.
   * Discord bot info
-    * Discord bot client ID - The bot client ID you copied down earlier
-    * Discord bot token - The bot token you copied down earlier
+    * `Discord bot client ID` - The bot client ID you copied down earlier
+    * `Discord bot token` - The bot token you copied down earlier
   * Trait / count based role assignments
     * Premium verification feature
     * This is where you can assign roles based on NFT metadata and number of NFTs held
-      * Metadata key - Can be `*` or the name of a metadata field (e.g. `Shirt`)
-      * Metadata value - Can be `*` or the name of a metadata value (e.g. `Red`)
-      * Discord role ID - The role ID to assign if the user matches criteria
-      * # - Must be a number, indicating the number of matching NFTs in the user's wallet
+      * `Metadata key` - Can be `*` or the name of a metadata field (e.g. `Shirt`)
+      * `Metadata value` - Can be `*` or the name of a metadata value (e.g. `Red`)
+      * `Discord role ID` - The role ID to assign if the user matches criteria
+      * `#` - Must be a number, indicating the number of matching NFTs in the user's wallet
     * Example - Diamond status for 5 NFTs held
       * Key=`*`, Value=`*`, Role=`123`, Count=`5`
       * Key=`*`, Value=`*`, Role=`456`, Count=`10`
