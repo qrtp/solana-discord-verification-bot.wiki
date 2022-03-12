@@ -63,7 +63,7 @@ Developer mode allows you to copy Discord IDs for items like your server and rol
 ### Step 4 - Get your Discord Server ID
 
 * Right click your Discord server icon, and there will be a "Copy ID" option at the bottom of the menu
-* **Save this ID, you will need it later**
+* **Save this server ID, you will need it later**
 
 ### Step 5 - Create Discord roles in your server
 You need to create at lease one Discord role on your server that you want to assign to your NFT holders. 
@@ -72,7 +72,7 @@ You need to create at lease one Discord role on your server that you want to ass
 * Select "Server Settings" and then "Roles"
 * Click "Create Role" button to create your custom role
 * **Right click the new role and copy the ID, you'll need this later**
-* IMPORTANT - in the server role list, slide your new bot _higher_ than the role you want to assign. Since discord roles are hierarchical, the bot must have more permission than the role it is trying to assign.
+* IMPORTANT - in the server role list, slide your new bot _higher_ than the Discord role you want to assign. Since Discord roles are hierarchical, the bot must have more permission than the role it is trying to assign.
 
 ### Step 5 - Register your project at NFT 4 Cause
 It's time to setup your project with the verification service.
@@ -81,3 +81,12 @@ It's time to setup your project with the verification service.
 * If you want to enable premium features, now is a good time to [mint a Pandemic Heroes NFT](https://mint.nft4cause.app)
 * In a new browser window navigate to [https://verify.4cause.app/manage](https://verify.4cause.app/manage)
 * Click "Connect Wallet" and sign the verification message
+* Fill out the project registration form
+  * Project info field (self explanatory)
+  * Mint info
+    * Update authority ID - **(required)** Find one of your NFTs and look it up on solscan, like [this one](https://solscan.io/token/4hC6miMZr3f7SCPC9Eq4K8krMYDHcxF3WFbEdT73QkfY) in our Pandemic Heroes collection. Copy the update authority ID and paste into this field, which in our example NFT is `
+8DyNeQYMWY6NLpPN7S1nTcDy2WXLnm5rzrtdWA2H2t6Y`
+    * Treasury / royalty wallet ID - **(required)** This is the Solana wallet that we will monitor for sales activity. It can be your treasury wallet (during a mint) or royalty wallet (for secondary sales). Copy the desired wallet ID and paste into this field.
+    * White list token ID - (optional) This can be a _comma separated list_ of white list token IDs or additionally NFT update authority IDs we will consider when determining user holding status.
+
+<img width="649" alt="image" src="https://user-images.githubusercontent.com/21039114/158034128-2ddf563d-0601-4795-9f59-e33302fa95e3.png">
