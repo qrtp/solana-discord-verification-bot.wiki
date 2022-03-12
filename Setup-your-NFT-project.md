@@ -31,41 +31,53 @@ Our mission is giving back to communities at every level. We won't take up a lot
 ## Setup your Solana NFT project for verification
 Let's get started, the whole process should take less than 10 minutes if you go quick! If you don't want to read, we have a [video walkthrough](https://www.youtube.com/watch?v=QFRDIN4athM) showing how to set everything up from start to finish.
 
-### Step 1 - Setup your Discord bot
+### Step 1 - Create a Discord bot
 A Discord bot must be created and invited to your server. Our verification service will interact with this bot to assign roles to your Discord users. 
 
 * Navigate to [https://discord.com/developers/applications](https://discord.com/developers/applications) to get started
 * Click "New Application" at the top right of the screen and choose a name for your bot
 * Click "Bot" button on the left navigation of your new application
-* * Click "Add Bot" button
-* * Click "Reset Token" button on your new bot
-* * **Write down the bot token, you'll need this alter**
-* * Scroll down on the bot page and enable "Presence intent" and "Server members intent"
+  * Click "Add Bot" button
+  * Click "Reset Token" button on your new bot
+  * **Write down the bot token, you'll need this alter**
+  * Scroll down on the bot page and enable "Presence intent" and "Server members intent"
 * Click "OAuth2" button on the left navigation of your new application
-* * Click "Reset Secret" button
-* * **Write down the client secret, you'll need this later**
-* * **Write down the client ID, you'll need this later**
+  * Click "Reset Secret" button
+  * **Write down the client secret, you'll need this later**
+  * **Write down the client ID, you'll need this later**
 * Click the "URL Generator" under "OAuth2" on the left navigation of your new application
-* * Click "bot" in the middle column
-* * Click "Administrator" on the bottom left column
-* * Scroll down and copy the URL that has been created
+  * Click "bot" in the middle column
+  * Click "Administrator" on the bottom left column
+  * Scroll down and copy the URL that has been created
 
 ### Step 2 - Invite the new Discord bot to your server
 Use the URL from the step above and paste it into a new browser window. This will initiate the process to invite your new bot to your Discord server. Select the desired Discord server and approve all the authorizations.
 
 ### Step 3 - Turn on developer mode in Discord preferences
+Developer mode allows you to copy Discord IDs for items like your server and roles. You'll need these IDs when you register your Discord server with the NFT 4 Cause verification service.
 
-### Step 4 - Create Discord roles in your server
+* In Discord, click the gear icon to open up your user settings
+* Click "Advanced"
+* Tick the box that says "Developer Mode"
+
+### Step 4 - Get your Discord Server ID
+
+* Right click your Discord server icon, and there will be a "Copy ID" option at the bottom of the menu
+* **Save this ID, you will need it later**
+
+### Step 5 - Create Discord roles in your server
 You need to create at lease one Discord role on your server that you want to assign to your NFT holders. 
 
 * Right click your server
-* Select "settings"
-* Select "roles"
-* Add a new role and choose a name
+* Select "Server Settings" and then "Roles"
+* Click "Create Role" button to create your custom role
 * **Right click the new role and copy the ID, you'll need this later**
 * IMPORTANT - in the server role list, slide your new bot _higher_ than the role you want to assign. Since discord roles are hierarchical, the bot must have more permission than the role it is trying to assign.
 
 ### Step 5 - Register your project at NFT 4 Cause
 It's time to setup your project with the verification service.
 
+* Select a Phantom or Solflare wallet you want to use to login to the verification service
+* If you want to enable premium features, now is a good time to [mint a Pandemic Heroes NFT](https://mint.nft4cause.app)
 * In a new browser window navigate to [https://verify.4cause.app/manage](https://verify.4cause.app/manage)
+* Click "Connect Wallet" and sign the verification message
