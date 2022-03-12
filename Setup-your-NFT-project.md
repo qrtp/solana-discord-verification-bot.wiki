@@ -17,3 +17,15 @@ Advanced verification is reserved for our [NFT holders](https://mint.nft4cause.a
 * Role 1 - User holds at least 1 NFT
 * Role 2 - User holds at least 5 NFTs
 * Role 3 - User holds at least 10 NFTs
+
+## How to upgrade to premium service
+Simply make a donation by minting one of our [Pandemic Heroes NFT's](https://mint.nft4cause.app) for 1 SOL. Keep this NFT in the wallet used to manage your project, and it will unlock all the premium features of our service. Every time you save your project from the management console, we analyze your wallet to determine if premium services are available.
+
+### Donation?
+We donate 80% of all our NFT proceeds to charity, chosen by our holders. Every quarter our [DAO](https://realms.today/dao/NFT4CauseDAO) holds a vote to select global nonprofit organizations to support from the treasury. The remaining 20% of the funds support development of tools such as this to enhance the Solana community.
+
+### Who is NFT 4 Cause?
+Our mission is giving back to communities at every level. We won't take up a lot of space about it on this guide, but there's a whole website about our mission. Learn more about the team at [https://www.nft4cause.app](https://www.nft4cause.app).
+
+## Setup your Solana NFT project for verification
+Let's get started, the whole process should take less than 10 minutes if you go quick! If you don't want to read, we have a [video walkthrough](https://www.youtube.com/watch?v=QFRDIN4athM) showing how to set everything up from start to finish.
