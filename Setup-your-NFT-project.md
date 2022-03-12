@@ -74,7 +74,7 @@ You need to create at lease one Discord role on your server that you want to ass
 * **Right click the new role and copy the ID, you'll need this later**
 * IMPORTANT - in the server role list, slide your new bot _higher_ than the Discord role you want to assign. Since Discord roles are hierarchical, the bot must have more permission than the role it is trying to assign.
 
-### Step 5 - Register your project at NFT 4 Cause
+### Step 6 - Register your project at NFT 4 Cause
 It's time to setup your project with the verification service.
 
 * Select a Phantom or Solflare wallet you want to use to login to the verification service
@@ -88,5 +88,23 @@ It's time to setup your project with the verification service.
 8DyNeQYMWY6NLpPN7S1nTcDy2WXLnm5rzrtdWA2H2t6Y`
     * Treasury / royalty wallet ID - **(required)** This is the Solana wallet that we will monitor for sales activity. It can be your treasury wallet (during a mint) or royalty wallet (for secondary sales). Copy the desired wallet ID and paste into this field.
     * White list token ID - (optional) This can be a _comma separated list_ of white list token IDs or additionally NFT update authority IDs we will consider when determining user holding status.
+  * Discord server info
+    * Discord URL - An invite link URL to your server
+    * Discord server ID - The server ID you copied down earlier
+    * Discord default role ID - The role ID you copied down earlier. For basic verification, this is the role all users will receive if they hold at least one of your project's NFTs.
+  * Discord bot info
+    * Discord bot client ID - The bot client ID you copied down earlier
+    * Discord bot token - The bot token you copied down earlier
+  * Trait / count based role assignments
+    * Premium verification feature
+    * This is where you can assign roles based on NFT metadata and number of NFTs held
+      * Metadata key - Can be `*` or the name of a metadata field (e.g. `Shirt`)
+      * Metadata value - Can be `*` or the name of a metadata value (e.g. `Red`)
+      * Discord role ID - The role ID to assign if the user matches criteria
+      * # - Must be a number, indicating the number of matching NFTs in the user's wallet
+    * Example - Diamond status for 5 NFTs held
+      * Key=`*`, Value=`*`, Role=`123`, Count=`5`
+      * Key=`*`, Value=`*`, Role=`456`, Count=`10`
+      * Will assign Discord role `123` to users holding 5 or more NFTs and role `456` to users holding 10 or more NFTs
 
 <img width="649" alt="image" src="https://user-images.githubusercontent.com/21039114/158034128-2ddf563d-0601-4795-9f59-e33302fa95e3.png">
