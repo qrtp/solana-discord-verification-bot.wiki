@@ -114,5 +114,29 @@ It's time to setup your project with the verification service.
     * Create a new Webhook and copy the URL
     * Paste the webhook URL into the `Discord webhook URL` field
 * Click the "Save" button
+* Make note of the custom verification URL under "Discord Verification Service"
+  * It will look like `https://verify.4cause.app/yourServiceName`
+  * Make sure to replace `yourServiceName` with the actual value displayed on the page
 
+### Step 7 - Update the Discord bot to include the OAuth URL
+Your users will use the custom URL `https://verify.4cause.app/yourServiceName` to verify their holding status with your Discord server. You must tell your Discord bot about this URL.
+
+* Go back to your Discord bot in the developer portal
+* Click "General" under "OAuth2" settings in the left navigation
+* Click "Add Redirect" button
+* Paste the url `https://verify.4cause.app/yourServiceName` into this box
+* Make sure to replace `yourServiceName` with your actual service name
+* Click "Save"
+
+### Step 8 - Test it out
+You should now be ready to verify your NFT holders with our service.
+
+* Navigate to your custom URL `https://verify.4cause.app/yourServiceName`
+* Follow the onscreen prompts to authorize discord
+* Click "Connect Wallet" and make sure to select a wallet that holds your configured NFT
+* Sign the message
+* Wait for the "you're verified!" message to appear on screen
+
+## Sample project registration page
+The project registration page is included below for reference
 <img width="649" alt="image" src="https://user-images.githubusercontent.com/21039114/158034128-2ddf563d-0601-4795-9f59-e33302fa95e3.png">
