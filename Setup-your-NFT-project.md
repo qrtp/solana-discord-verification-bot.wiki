@@ -96,7 +96,7 @@ It's time to setup your project with the verification service.
     * `Discord bot client ID` - The bot client ID you copied down earlier
     * `Discord bot token` - The bot token you copied down earlier
   * Trait / count based role assignments
-    * Premium verification feature
+    * _Premium verification feature_
     * This is where you can assign roles based on NFT metadata and number of NFTs held
       * `Metadata key` - Can be `*` or the name of a metadata field (e.g. `Shirt`)
       * `Metadata value` - Can be `*` or the name of a metadata value (e.g. `Red`)
@@ -106,5 +106,13 @@ It's time to setup your project with the verification service.
       * Key=`*`, Value=`*`, Role=`123`, Count=`5`
       * Key=`*`, Value=`*`, Role=`456`, Count=`10`
       * Will assign Discord role `123` to users holding 5 or more NFTs and role `456` to users holding 10 or more NFTs
+  * Sales tracking notifications
+    * _Premium feature_
+    * Right click the Discord channel you want to receive sales notifications
+    * Click "Edit Channel"
+    * Click "Integrations"
+    * Create a new Webhook and copy the URL
+    * Paste the webhook URL into the `Discord webhook URL` field
+* Click the "Save" button
 
 <img width="649" alt="image" src="https://user-images.githubusercontent.com/21039114/158034128-2ddf563d-0601-4795-9f59-e33302fa95e3.png">
