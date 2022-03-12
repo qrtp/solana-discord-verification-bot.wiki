@@ -1,4 +1,6 @@
-This guide walks you through the simple process of registering your project with our hosted Discord verification service. There are two tiers of service:
+Our mission is to offer a 100% usable service for free to all Solana NFT projects. When we started out as a new NFT project, we were shocked at how expensive many of these essential services could cost a project that had not yet made any money! We filled the gap by creating opensource software and hosting it on highly available cloud platforms.
+
+While the service is free, we do offer two tiers of service:
 
 * Free tier - basic verification services for all projects
 * Premium tier - advanced verification services for our [NFT holders](http://mint.nft4cause.app)
