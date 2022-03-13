@@ -1,4 +1,4 @@
-Welcome! This project enables Solana NFT project owners to assign custom Discord server roles to users holding their NFT. Once your project is setup, your users follow this simple process:
+Welcome! The NFT 4 Cause discord verification service enables Solana NFT project owners to assign custom Discord server roles to users holding their NFT. Once your project is setup, your users follow this simple process:
 
 * The Discord user navigates to the project's custom verification URL
 * User signs a message to prove ownership of the wallet
