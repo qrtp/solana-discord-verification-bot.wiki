@@ -8,7 +8,7 @@ A Discord bot must be created and invited to your server. Our verification servi
 * Click "Bot" button on the left navigation of your new application
   * Click "Add Bot" button
   * Click "Reset Token" button on your new bot
-  * **Write down the bot token, you'll need this alter**
+  * **Write down the bot token, you'll need this later**
   * Scroll down on the bot page and enable "Presence intent" and "Server members intent"
 * Click "OAuth2" button on the left navigation of your new application
   * Click "Reset Secret" button
