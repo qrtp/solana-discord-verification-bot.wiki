@@ -35,7 +35,7 @@ Developer mode allows you to copy Discord IDs for items like your server and rol
 * **Save this server ID, you will need it later**
 
 ### Step 5 - Create Discord roles in your server
-You need to create at lease one Discord role on your server that you want to assign to your NFT holders. 
+You need to create at least one Discord role on your server that you want to assign to your NFT holders. 
 
 * Right click your server
 * Select "Server Settings" and then "Roles"
